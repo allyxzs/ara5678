@@ -1,0 +1,33 @@
+{
+ "n": 5678,
+ "name": "Fall Prevention for Elders Guide",
+ "function": "Interactive fall prevention for elders guide with educational guidance, myths and truths and FAQs",
+ "palette": "#90e0a8",
+ "layout": "kit",
+ "port": 56780,
+ "defaults": [
+  22.0,
+  5.5,
+  1.0,
+  6.0
+ ],
+ "result": [
+  16.5,
+  2.75,
+  11.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (fall prevention steps)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 h24 V72 h24 V48 h24 V24\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M24 78 h72\" stroke=\"#90e0a8\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"14\" r=\"6\" fill=\"#90e0a8\"/></svg>"
+}
